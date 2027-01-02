@@ -359,18 +359,18 @@ dev = ["argcomplete", "attrs (>=19.2)", "hypothesis (>=3.56)", "mock", "requests
 
 [[package]]
 name = "pytest-golden"
-version = "1.0.1"
+version = "1.0.2"
 description = "Plugin for pytest that offloads expected outputs to data files"
 optional = false
-python-versions = ">=3.9"
+python-versions = ">=3.10"
 groups = ["dev"]
 files = [
-    {file = "pytest_golden-1.0.1-py3-none-any.whl", hash = "sha256:189abdbf61bad53423db5a9005390c1f96cc1aa404e39f2cbeea8a229a17b99b"},
-    {file = "pytest_golden-1.0.1.tar.gz", hash = "sha256:968d01ab05d330fa10b310545fe8fd9aeb75d3a5b9a513fdbe91b89230b68938"},
+    {file = "pytest_golden-1.0.2-py3-none-any.whl", hash = "sha256:88bb1020852a9c6930f2c43be682ce2667de5f253b96d0a209296870ed47280b"},
+    {file = "pytest_golden-1.0.2.tar.gz", hash = "sha256:c3ab1c3935e87a35944945c73210a8859dcfb71f9ca5900abca2500f05402b41"},
 ]
 
 [package.dependencies]
-pytest = ">=6.1.2"
+pytest = ">=6.2.5"
 ruamel-yaml = ">=0.16.12,<1.0"
 testfixtures = ">=6.15.0"
 
